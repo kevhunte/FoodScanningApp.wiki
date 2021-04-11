@@ -25,7 +25,7 @@ Response Body: TBD
 
 ### PATCH - /user/{userId}/profile/
 
-Updates a user's information.
+Updates a user's information. Only allowed for owner of the profile.
 
 Request Body: TBD
 
@@ -130,6 +130,16 @@ Response Code: TBD
 Response Body: TBD
 
 ## CalorieTracker
+
+### GET - /user/{userId}/calorietracker/item/{calorieTrackerId}/
+
+Returns an individual calorie tracker record.
+
+Request Body: TBD
+
+Response Code: TBD
+
+Response Body: TBD
 
 ### GET - /user/{userId}/calorietracker/
 
