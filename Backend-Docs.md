@@ -3,50 +3,62 @@
 
 ## User
 
-# GET - /user/profile/{userId}/
+### GET - /user/{userId}/profile/
 
 Returns an object of the user's information.
 
-# POST - /user/profile/
+Request Body: TBD
 
-# PATCH - /user/profile/{userId}/
+Response Code: TBD
+
+Response Body: TBD
+
+### POST - /user/profile/
+
+### PATCH - /user/{userId}/profile/
 
 ## Followers
 
-# GET - /user/followers/{userId}/
+### GET - /user/{userId}/followers/
 
-# DELETE - /user/followers/{userId}/{otherUserId}/
+### PATCH - /user/{userId}/followers/
+
+### DELETE - /user/{userId}/followers/{otherUserId}/
 
 ## Following
 
-# GET - /user/following/{userId}/
+### GET - /user/{userId}/following/
 
-# DELETE - /user/following/{userId}/{otherUserId}/
+### POST - /user/{userId}/following/
+
+### DELETE - /user/{userId}/following/{otherUserId}/
 
 ## Favorites
 
-# GET - /user/favorites/{userId}/folder/{favoriteFolderNumber}/
+### GET - /user/{userId}/favorites/{favoriteFolderNumber}/
 
-# POST - /user/favorites/
+### POST - /user/{userId}/favorites/
 
-# DELETE - /user/favorites/{userId}/folder/{favoriteFolderNumber}/
+### DELETE - /user/{userId}/favorites/{favoriteFolderNumber}/item/{foodId}/
 
 
 ## CalorieTracker
 
-# GET - /user/calorietracker/{userId}/
+### GET - /user/{userId}/calorietracker/
 
-# POST - /user/calorietracker/
+### POST - /user/{userId}/calorietracker/
 
-# PATCH - /user/calorietracker/{userId}/item/{calorieTrackerId}/
+### PATCH - /user/{userId}/calorietracker/item/{calorieTrackerId}/
 
-# DELETE - /user/calorietracker/{userId}/item/{calorieTrackerId}/
+### DELETE - /user/{userId}/calorietracker/item/{calorieTrackerId}/
 
 
 ## Food
 
-# GET - /food/{foodId}/
+### GET - /food/{foodId}/
 
 ## Store
 
-# GET - /store/items/{foodId}/
+### GET - /store/{storeId}/
+
+### GET - /store/items/{foodId}/
