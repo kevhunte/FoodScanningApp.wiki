@@ -3,11 +3,11 @@
 
 ## User
 
+Request Headers: Authorization: "Bearer {Token}"
+
 ### GET - /user/{userId}/profile/
 
 Returns an object of the user's information.
-
-Request Body: TBD
 
 Response Code: TBD
 
@@ -34,6 +34,8 @@ Response Code: TBD
 Response Body: TBD
 
 ## Followers
+
+Request Headers: Authorization: "Bearer {Token}"
 
 ### GET - /user/{userId}/followers/
 
@@ -67,6 +69,8 @@ Response Body: TBD
 
 ## Following
 
+Request Headers: Authorization: "Bearer {Token}"
+
 ### GET - /user/{userId}/following/
 
 Returns a list of individuals the user is following.
@@ -99,6 +103,8 @@ Response Body: TBD
 
 ## Favorites
 
+Request Headers: Authorization: "Bearer {Token}"
+
 ### GET - /user/{userId}/favorites/{favoriteFolderNumber}/
 
 Returns a list of favorites for a particular folder. Returns the first folder by default.
@@ -130,6 +136,8 @@ Response Code: TBD
 Response Body: TBD
 
 ## CalorieTracker
+
+Request Headers: Authorization: "Bearer {Token}"
 
 ### GET - /user/{userId}/calorietracker/item/{calorieTrackerId}/
 
@@ -183,6 +191,8 @@ Response Body: TBD
 
 ## Food
 
+Request Headers: Authorization: "Bearer {Token}"
+
 ### GET - /food/{foodId}/
 
 Returns the information about a food item.
@@ -194,6 +204,8 @@ Response Code: TBD
 Response Body: TBD
 
 ## Store
+
+Request Headers: Authorization: "Bearer {Token}"
 
 ### GET - /store/{storeId}/
 
