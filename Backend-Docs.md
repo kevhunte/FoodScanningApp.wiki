@@ -22,7 +22,21 @@ Request Body: TBD
 
 Response Codes: 201, 400, 500
 
-Response Body: TBD
+Response Body: 
+On Success - 201
+{
+ id: ""
+}
+
+On Failure - 400
+{
+ErrorMessage: ""
+}
+
+On Internal Server Error - 500
+{
+ErrorMessage: ""
+}
 
 ### PATCH - /user/{userId}/profile/
 
@@ -84,7 +98,26 @@ Request Body: TBD
 
 Response Codes: 201, 400, 404, 500
 
-Response Body: TBD
+Response Body: 
+On Success - 201
+{
+ id: ""
+}
+
+On Failure - 400
+{
+ErrorMessage: ""
+}
+
+On User Not Found - 404
+{
+ErrorMessage: ""
+}
+
+On Internal Server Error - 500
+{
+ErrorMessage: ""
+}
 
 ### DELETE - /user/{userId}/following/{otherUserId}/
 
@@ -114,7 +147,26 @@ Request Body: TBD
 
 Response Codes: 201, 400, 404, 500
 
-Response Body: TBD
+Response Body: 
+On Success - 201
+{
+ id: ""
+}
+
+On Failure - 400
+{
+ErrorMessage: ""
+}
+
+On User Not Found - 404
+{
+ErrorMessage: ""
+}
+
+On Internal Server Error - 500
+{
+ErrorMessage: ""
+}
 
 ### DELETE - /user/{userId}/favorites/{favoriteFolderNumber}/item/{foodId}/
 
@@ -152,7 +204,26 @@ Request Body: TBD
 
 Response Codes: 201, 400, 404, 500
 
-Response Body: TBD
+Response Body: 
+On Success - 201
+{
+ id: ""
+}
+
+On Failure - 400
+{
+ErrorMessage: ""
+}
+
+On User Not Found - 404
+{
+ErrorMessage: ""
+}
+
+On Internal Server Error - 500
+{
+ErrorMessage: ""
+}
 
 ### PATCH - /user/{userId}/calorietracker/item/{calorieTrackerId}/
 
