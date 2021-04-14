@@ -1,5 +1,6 @@
 # Endpoints
 
+Endpoints called without a valid token will receive a 401 response
 
 ## User
 
@@ -9,7 +10,7 @@ Request Headers: Authorization: "Bearer {Token}"
 
 Returns an object of the user's information.
 
-Response Code: TBD
+Response Codes: 200, 404, 500
 
 Response Body: TBD
 
@@ -19,7 +20,7 @@ Creates a new user.
 
 Request Body: TBD
 
-Response Code: TBD
+Response Codes: 201, 400, 500
 
 Response Body: TBD
 
@@ -29,7 +30,7 @@ Updates a user's information. Only allowed for owner of the profile.
 
 Request Body: TBD
 
-Response Code: TBD
+Response Codes: 201, 400, 404, 500
 
 Response Body: TBD
 
@@ -41,9 +42,7 @@ Request Headers: Authorization: "Bearer {Token}"
 
 Returns a list of individuals following a user.
 
-Request Body: TBD
-
-Response Code: TBD
+Response Codes: 200, 404, 500
 
 Response Body: TBD
 
@@ -53,7 +52,7 @@ Updates the relationship between the user and one of their followers.
 
 Request Body: TBD
 
-Response Code: TBD
+Response Codes: 201, 400, 404, 500
 
 Response Body: TBD
 
@@ -61,9 +60,7 @@ Response Body: TBD
 
 Removes a follower from the user's list. Also will remove the user from the follower's list.
 
-Request Body: TBD
-
-Response Code: TBD
+Response Codes: 200, 404, 500
 
 Response Body: TBD
 
@@ -75,9 +72,7 @@ Request Headers: Authorization: "Bearer {Token}"
 
 Returns a list of individuals the user is following.
 
-Request Body: TBD
-
-Response Code: TBD
+Response Codes: 200, 404, 500
 
 Response Body: TBD
 
@@ -87,7 +82,7 @@ Allows the user to follow an individual. Also updates the individual's list of f
 
 Request Body: TBD
 
-Response Code: TBD
+Response Codes: 201, 400, 404, 500
 
 Response Body: TBD
 
@@ -95,9 +90,7 @@ Response Body: TBD
 
 Allows a user to unfollow an individual.
 
-Request Body: TBD
-
-Response Code: TBD
+Response Codes: 200, 404, 500
 
 Response Body: TBD
 
@@ -109,9 +102,7 @@ Request Headers: Authorization: "Bearer {Token}"
 
 Returns a list of favorites for a particular folder. Returns the first folder by default.
 
-Request Body: TBD
-
-Response Code: TBD
+Response Codes: 200, 404, 500
 
 Response Body: TBD
 
@@ -121,7 +112,7 @@ Adds a food item to the user's folder.
 
 Request Body: TBD
 
-Response Code: TBD
+Response Codes: 201, 400, 404, 500
 
 Response Body: TBD
 
@@ -129,9 +120,7 @@ Response Body: TBD
 
 Removes a food item from the user's folder.
 
-Request Body: TBD
-
-Response Code: TBD
+Response Codes: 200, 404, 500
 
 Response Body: TBD
 
@@ -143,9 +132,7 @@ Request Headers: Authorization: "Bearer {Token}"
 
 Returns an individual calorie tracker record.
 
-Request Body: TBD
-
-Response Code: TBD
+Response Codes: 200, 404, 500
 
 Response Body: TBD
 
@@ -153,9 +140,7 @@ Response Body: TBD
 
 Returns a list of foods a user has eaten.
 
-Request Body: TBD
-
-Response Code: TBD
+Response Codes: 200, 404, 500
 
 Response Body: TBD
 
@@ -165,7 +150,7 @@ Creates a calorie entry.
 
 Request Body: TBD
 
-Response Code: TBD
+Response Codes: 201, 400, 404, 500
 
 Response Body: TBD
 
@@ -175,7 +160,7 @@ Updates a calorie entry.
 
 Request Body: TBD
 
-Response Code: TBD
+Response Codes: 201, 400, 404, 500
 
 Response Body: TBD
 
@@ -183,9 +168,7 @@ Response Body: TBD
 
 Removes a calorie entry.
 
-Request Body: TBD
-
-Response Code: TBD
+Response Codes: 200, 404, 500
 
 Response Body: TBD
 
@@ -197,9 +180,7 @@ Request Headers: Authorization: "Bearer {Token}"
 
 Returns the information about a food item.
 
-Request Body: TBD
-
-Response Code: TBD
+Response Codes: 200, 404, 500
 
 Response Body: TBD
 
@@ -211,9 +192,7 @@ Request Headers: Authorization: "Bearer {Token}"
 
 Returns the information about a store.
 
-Request Body: TBD
-
-Response Code: TBD
+Response Codes: 200, 404, 500
 
 Response Body: TBD
 
@@ -221,8 +200,6 @@ Response Body: TBD
 
 Returns a list of stores that contain a food item.
 
-Request Body: TBD
-
-Response Code: TBD
+Response Codes: 200, 404, 500
 
 Response Body: TBD
