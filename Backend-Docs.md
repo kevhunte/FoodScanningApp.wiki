@@ -253,7 +253,29 @@ Returns the information about a food item.
 
 Response Codes: 200, 404, 500
 
-Response Body: TBD
+Response Body: 
+{
+  foodId: ID
+  name: String
+  ingredients: String
+  servingSize: Int
+  servingSizeUnit: String
+  labelNutrients: {
+    fat: { value: Int },
+    saturatedFat: { value: Int },
+    transFat: { value: Int },
+    cholesterol: { value: Int},
+    sodium: { value: Int },
+    carbohydrates: { value: Int },
+    fiber: { value: Int },
+    sugars: { value: Int },
+    protein: { value: Int },
+    calcium: { value: Int },
+    iron: { value: Int },
+    potassium: { value: Int },
+    calories: { value: Int }
+  }
+}
 
 ## Store
 
