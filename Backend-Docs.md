@@ -289,7 +289,7 @@ Response Codes: 200, 404, 500
 
 Response Body: TBD
 
-### GET - /store/items/{foodId}/
+### GET - /store/items/{foodId}/?long={longitude}&lat={latitude}
 
 Returns a list of stores that contain a food item.
 
