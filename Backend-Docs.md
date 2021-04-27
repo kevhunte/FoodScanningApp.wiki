@@ -289,9 +289,9 @@ Response Codes: 200, 404, 500
 
 Response Body: TBD
 
-### GET - /store/items/{foodId}/?long={longitude}&lat={latitude}
+### GET - /store/items/{foodId}/?long={longitude}&lat={latitude}&radius=10000
 
-Returns a list of stores that contain a food item.
+Returns a list of stores that contain a food item. Radius is an optional query string, and will default to 2000 meters by default of the given coordinates.
 
 Response Codes: 200, 404, 500
 
