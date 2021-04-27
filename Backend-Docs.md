@@ -289,10 +289,16 @@ Response Codes: 200, 404, 500
 
 Response Body: TBD
 
-### GET - /store/items/{foodId}/?long={longitude}&lat={latitude}&radius=10000
+### GET - /store/items/{foodId}/?long={longitude}&lat={latitude}&radius={radius}
 
 Returns a list of stores that contain a food item. Radius is an optional query string, and will default to 2000 meters by default of the given coordinates.
 
 Response Codes: 200, 404, 500
 
-Response Body: TBD
+Response Body:
+
+200 - [{"formatted_address":"95 E Houston St, New York, NY 10002, United States","geometry":{"location":{"lat":40.7238246,"lng":-73.99231019999999},"viewport":{"northeast":{"lat":40.72523857989272,"lng":-73.99092327010727},"southwest":{"lat":40.72253892010727,"lng":-73.99362292989271}}},"name":"Whole Foods Market","opening_hours":{"open_now":true},"photos":[{"height":4032,"html_attributions":["<a href=\"https://maps.google.com/maps/contrib/103579957491410786911\">Jolene Stahn</a>"],"photo_reference":"ATtYBwKgLSWQOurl8eeRKoaFvZZYpBS18KB4aWsXiGWjC5vPYNIZoIVmcebti__3lb5_r40B6Zx2DF9_OYd6_vHx_6Q_sfjQpgscjtKBSA8-f5vzC1IacC64-s_JKdB2_hvd-_HbXZdfuSZv-plGPgEhRozwTypXJ9kECo0Z_VhrXeERp4KB","width":3024}]}]
+
+404 - {"ErrorMessage":"Food not found"}
+
+400 - {"ErrorMessage":"foodId, long, and lat are required. E.g. /store/items/{foodId}/?long={longitude}&lat={latitude}"}
