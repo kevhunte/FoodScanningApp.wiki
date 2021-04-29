@@ -293,11 +293,27 @@ Response Body: TBD
 
 Returns a list of stores that contain a food item. Radius is an optional query string, and will default to 2000 meters by default of the given coordinates.
 
+Implented using Google's [Text Search API](https://developers.google.com/maps/documentation/places/web-service/search#TextSearchRequests)
+
 Response Codes: 200, 404, 500
 
 Response Body:
 
-200 - [{"formatted_address":"95 E Houston St, New York, NY 10002, United States","geometry":{"location":{"lat":40.7238246,"lng":-73.99231019999999},"viewport":{"northeast":{"lat":40.72523857989272,"lng":-73.99092327010727},"southwest":{"lat":40.72253892010727,"lng":-73.99362292989271}}},"name":"Whole Foods Market","opening_hours":{"open_now":true},"photos":[{"height":4032,"html_attributions":["<a href=\"https://maps.google.com/maps/contrib/103579957491410786911\">Jolene Stahn</a>"],"photo_reference":"ATtYBwKgLSWQOurl8eeRKoaFvZZYpBS18KB4aWsXiGWjC5vPYNIZoIVmcebti__3lb5_r40B6Zx2DF9_OYd6_vHx_6Q_sfjQpgscjtKBSA8-f5vzC1IacC64-s_JKdB2_hvd-_HbXZdfuSZv-plGPgEhRozwTypXJ9kECo0Z_VhrXeERp4KB","width":3024}]}]
+200 - [{
+      business_status: 'OPERATIONAL',
+      formatted_address: '97 Stanton St, New York, NY 10002, United States',
+      geometry: [Object],
+      icon: 'https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/shopping-71.png',
+      name: 'Freshco Grocery & Deli',
+      opening_hours: [Object],
+      photos: [Array],
+      place_id: 'ChIJA7_-V4FZwokRaPb9ROqPsyc',
+      plus_code: [Object],
+      rating: 3.7,
+      reference: 'ChIJA7_-V4FZwokRaPb9ROqPsyc',
+      types: [Array],
+      user_ratings_total: 54
+    }]
 
 404 - {"ErrorMessage":"Food not found"}
 
