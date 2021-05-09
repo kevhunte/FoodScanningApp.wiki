@@ -14,4 +14,22 @@ https://blog.logrocket.com/how-to-make-http-requests-like-a-pro-with-axios/
 
 https://www.npmjs.com/package/axios
 
-https://www.youtube.com/watch?v=rpg1jOvGCtQ
+How To Make An API Request in ReactJS With Axios and Fetch https://www.youtube.com/watch?v=rpg1jOvGCtQ
+
+***
+https://rapidapi.com/blog/react-hooks-fetch-data-api/
+https://scotch.io/courses/10-react-challenges-beginner/fetch-and-display-from-an-api
+https://blog.bitsrc.io/things-you-should-know-when-fetching-data-for-react-components-39d61602feda
+https://levelup.gitconnected.com/fetch-api-data-with-axios-and-display-it-in-a-react-app-with-hooks-3f9c8fa89e7b
+
+https://css-tricks.com/using-data-in-react-with-the-fetch-api-and-axios/
+
+https://www.codegrepper.com/code-examples/javascript/how+can+we+fetch+data+from+api+in+using+axios+react
+
+https://www.codegrepper.com/code-examples/javascript/post+axios+react+app.post+
+
+https://javascript.plainenglish.io/what-is-axios-and-how-to-use-it-with-react-1470d19e1b83
+
+https://rapidapi.com/blog/axios-react-api-tutorial/
+
+
